@@ -8,9 +8,10 @@
 {%- set locale_items = locale_menu_items() -%}
 {#- A handful of languages is a menu; from eight it is a list to search. -#}
 <div class="locale-switcher">
-    {{ button_menu('ph:bold/translate', current_code|upper, locale_items, {
+    {{ button_menu('ph:bold/translate', '@component::label' | trans, locale_items, {
+        value: current_code|upper,
         menu_align: 'right',
         filter_from: 8,
-        attr: { title: '@component::label' | trans, 'aria-label': '@component::label' | trans },
+        attr: { title: '@component::label' | trans },
     }) }}
 </div>
