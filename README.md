@@ -1,6 +1,6 @@
 # symfony-translations-ds
 
-Version: 3.0.4
+Version: 3.0.5
 
 The design system side of wexample/symfony-translations: the language switcher
 
